@@ -1,0 +1,51 @@
+.philosophy-statement {
+  max-width: 24ch;
+  margin-bottom: clamp(32px, 5vw, 52px);
+}
+
+.philosophy-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line-light);
+}
+
+.philosophy-col {
+  padding: 28px 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.philosophy-col + .philosophy-col {
+  padding-left: 24px;
+  border-left: 1px solid var(--line-light);
+}
+
+.philosophy-col-kicker {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--flame-core);
+}
+
+.philosophy-col-copy {
+  margin: 0;
+  color: var(--ink-muted);
+  line-height: 1.65;
+  font-size: 0.96rem;
+}
+
+@media (max-width: 900px) {
+  .philosophy-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .philosophy-col {
+    padding: 22px 0;
+  }
+
+  .philosophy-col + .philosophy-col {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--line-light);
+  }
+}

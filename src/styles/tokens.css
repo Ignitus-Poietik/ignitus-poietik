@@ -1,0 +1,30 @@
+:root {
+  --surface-white: #ffffff;
+  --surface-paper: #f7f7f5;
+  --surface-soft: #efefec;
+  --ink-navy: #061020;
+  --navy-elevated: #0d1b31;
+  --ink-muted: #4b586e;
+  --ink-muted-dark: #a3b1c6;
+  --flame-core: #ff5a00;
+  --flame-tip: #ffb400;
+  --flame-soft: rgba(255, 90, 0, 0.08);
+
+  --line-light: rgba(6, 16, 32, 0.1);
+  --line-light-strong: rgba(6, 16, 32, 0.24);
+  --line-dark: rgba(255, 255, 255, 0.14);
+  --line-dark-strong: rgba(255, 255, 255, 0.3);
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --container-max: 1240px;
+  --gutter: clamp(18px, 3.5vw, 44px);
+  --section-pad: clamp(64px, 7.5vw, 108px);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}

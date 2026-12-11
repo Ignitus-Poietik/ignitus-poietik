@@ -1,0 +1,139 @@
+.solutions-header {
+  max-width: 64ch;
+}
+
+.solutions-lead {
+  margin: 14px 0 0;
+}
+
+.solutions-explorer {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+  margin-top: 40px;
+}
+
+.solutions-rail {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line-light);
+}
+
+.solution-tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  padding: 15px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--line-light);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.solution-tab:hover,
+.solution-tab.is-active {
+  background: var(--surface-paper);
+}
+
+.solution-active-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--flame-core);
+}
+
+.solution-tab-title {
+  font-weight: 500;
+  font-size: 0.98rem;
+  color: var(--ink-muted);
+}
+
+.solution-tab.is-active .solution-tab-title {
+  font-weight: 700;
+  color: var(--ink-navy);
+}
+
+.solution-stage {
+  border: 1px solid var(--line-light);
+  border-radius: var(--radius-md);
+  background: var(--surface-paper);
+  padding: clamp(24px, 3.5vw, 40px);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.solution-stage-title {
+  margin-bottom: 10px;
+}
+
+.solution-stage-desc {
+  margin: 0;
+  color: var(--ink-muted);
+  line-height: 1.68;
+  font-size: 1rem;
+}
+
+.solution-deliverables {
+  list-style: none;
+  margin: 0;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line-light);
+  display: grid;
+  gap: 10px;
+}
+
+.solution-deliverable-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--ink-navy);
+}
+
+.solution-deliverable-dash {
+  color: var(--flame-core);
+  font-weight: 700;
+}
+
+.solution-stage-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line-light);
+}
+
+.solution-footer-note {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.sectors-note {
+  margin-top: 40px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line-light);
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+.sectors-note strong {
+  color: var(--ink-navy);
+  margin-right: 8px;
+}
+
+@media (max-width: 920px) {
+  .solutions-explorer {
+    grid-template-columns: 1fr;
+  }
+}
